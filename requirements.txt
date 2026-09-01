@@ -7,3 +7,4 @@ pydantic-settings
 python-dotenv
 httpx
 python-multipart
+python-jose[cryptography]
